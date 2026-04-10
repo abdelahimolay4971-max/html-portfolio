@@ -1,0 +1,211 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.navigation{
+    background-color: blueviolet;
+    display: flex;
+    justify-content: space-between;
+}
+
+body{
+    color: aliceblue;
+    font-family: sans-serif;
+    background-color: #021A54;
+    margin-bottom: 30px;
+}
+
+span{
+    font-size: 40px;
+    color: blueviolet;
+}
+
+.links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.links a:hover{
+    background-color:black;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px ;
+}
+
+a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bolder;
+    color: aliceblue;
+}
+
+
+.mainsection{
+    margin-top: 30px;
+    text-align: center;
+}
+
+.mainsection p{
+    color: aliceblue;
+    /* font-size: 20px; */
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.mainsection img{
+    margin-top: 30px;
+    border-radius: 50%;
+    box-shadow: 10px 10px 20px 10px violet;
+}
+
+.title h1{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.images img{
+    border-radius: 50%;
+    height: 90px;
+    display: flex;
+    float: left;
+}
+
+.middlesection{
+    background-color: blueviolet;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+}
+
+.middlesection h2 {
+    color: black;
+    font-weight: bolder;
+}
+
+footer{
+    text-align: center;
+    margin-top: 60px;
+}
+
+button:hover{
+    box-shadow: 10px 10px  10px;
+}
+
+button{
+    background-color: blueviolet;
+    font-size: 30px;
+    border-radius: 10px;
+    color: aliceblue;
+}
+
+
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+
+    .mainsection {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #images {
+        justify-content: center;
+    }
+}
+
+
+
+/* ✨ Animations Added */
+
+/* Smooth transitions globally */
+* {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Navigation fade-in from top */
+.navigation {
+    animation: slideDown 1s ease forwards;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Links hover animation */
+.links a:hover {
+    transform: scale(1.1);
+}
+
+/* Main section fade-in */
+.mainsection {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Profile image floating effect */
+.mainsection img {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Middle section cards animation */
+.middlesection div {
+    animation: scaleUp 1s ease;
+}
+
+@keyframes scaleUp {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Button hover animation */
+button:hover {
+    transform: scale(1.1) rotate(2deg);
+}
+
+/* Footer fade-in */
+footer {
+    animation: fadeIn 2s ease-in-out;
+}
